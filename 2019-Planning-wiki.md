@@ -13,7 +13,7 @@ Please help me plan the coming Rhus meetings.
 **Edit webpage:** Make a pull request of `https://github.com/stefanedwards/studyGroup`. The website is built from the branch `gh-pages`
 
 
-Please send me your contact details (e-mail, mobile number if possible) me on sme@iysik.com so I contact you, 
+Please send me your contact details (e-mail, mobile number if possible) me on sme@iysik.com so I contact you. I intend to share your e-mail with other presenters/organisers of Rhus, so please voice any objections.
 
 ## The plan for 2019
 
